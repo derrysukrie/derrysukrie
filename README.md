@@ -7,9 +7,7 @@ I'm a **Frontend Engineer & React Native Developer** passionate about building s
 ---
 
 ### 🚀 What I'm Working On
-- 🏗 Creating design systems with Storybook.
-- 📱 Developing scalable **EdTech applications**.
-- 🔧 Optimizing performance and maintainability in **React** projects.
+- 📱 Developing super app for travelers
 
 ### 🛠 Tech Stack  
 
